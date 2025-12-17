@@ -1,7 +1,7 @@
-def test_subtraction_exists():
+def test_subtraction_different_numbers():
     from calculator import Calculator
     
     calc = Calculator()
     
-    result = calc.subtract(10, 4)
-    assert result == 6, "10 - 4 должно быть 6"
+    result = calc.subtract(20, 5)
+    assert result == 15, "20 - 5 должно быть 15"
