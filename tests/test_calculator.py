@@ -1,7 +1,8 @@
-def test_subtraction_different_numbers():
+def test_calculate_method():
     from calculator import Calculator
     
     calc = Calculator()
     
-    result = calc.subtract(20, 5)
-    assert result == 15, "20 - 5 должно быть 15"
+    assert calc.calculate('+', 5, 3) == 8
+    assert calc.calculate('-', 10, 4) == 6
+    assert calc.calculate('/', 15, 3) == 5
